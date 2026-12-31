@@ -77,7 +77,7 @@ function buildJsonLd(lang: Language) {
         email: 'enzo.norese@gmail.com',
         jobTitle: 'Software Engineer, AI & Cloud Builder',
         description: DESCRIPTIONS[lang],
-        worksFor: { '@type': 'Organization', name: 'TeamWork Capacitación Ltda.' },
+        worksFor: { '@type': 'Organization', name: 'Team-Work Capacitación Ltda.' },
         address: { '@type': 'PostalAddress', addressLocality: 'Santiago', addressCountry: 'CL' },
         nationality: { '@type': 'Country', name: 'Chile' },
         areaServed: [

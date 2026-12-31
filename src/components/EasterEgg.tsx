@@ -60,7 +60,7 @@ const FILES: Record<string, Line[]> = {
   'about.txt': [
     { text: 'Name:     Enzo Norese',                         cls: 'text-white' },
     { text: 'Role:     Software Engineer · AI & Cloud Builder', cls: 'text-gray-300' },
-    { text: 'Company:  TeamWork Chile',                      cls: 'text-gray-300' },
+    { text: 'Company:  Team-Work Chile',                      cls: 'text-gray-300' },
     { text: 'Location: Chile 🇨🇱',                         cls: 'text-gray-300' },
     { text: '' },
     { text: 'Certs:    AZ-900 · AZ-204 (in progress)',       cls: 'text-yellow-400' },

@@ -24,7 +24,7 @@
     "section_title": "About Me",
     "subtitle": "A little bit about who I am",
     "bio_1": "Computer Engineer with a background in electronics. I combine software engineering, applied AI, cloud architecture, and platform engineering to design and ship high-impact systems that power real business operations.",
-    "bio_2": "I have led two key initiatives: the Softland → Rex+ ERP migration, now complete, in production, and continuously improving, and the Digital 24/7 Recruiter — an AI-powered mass recruitment agent on Azure serverless, with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini) designed to process tens of thousands of applications during peak demand periods like Cyber Day.",
+    "bio_2": "I have led two key initiatives: the Softland → Rex+ ERP migration, now complete, in production, and continuously improving, and the Digital 24/7 Recruiter — an AI-powered mass recruitment agent on Azure serverless, with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini) designed to process hundreds of applications during peak demand periods like Cyber Day.",
     "bio_3": "My engineering philosophy — \"Augmented Engineering\" — positions AI tools as technical capability multipliers, not replacements for sound engineering judgment. I build beyond a single software layer, connecting product, backend, infrastructure, and operations to turn an idea into a working production system.",
     "capabilities": {
       "cloud_architecture": "Cloud architecture",
@@ -63,7 +63,7 @@
       },
       {
         "title": "AI agents & assistants",
-        "description": "I design assistants that handle, triage, and respond 24/7. Like the digital recruiter I built: it processes tens of thousands of applications with no human in the loop."
+        "description": "I design assistants that handle, triage, and respond 24/7. Like the digital recruiter I built: it processes hundreds of applications with no human in the loop."
       },
       {
         "title": "Software & cloud engineering",
@@ -92,12 +92,12 @@
     "jobs": [
       {
         "role": "Software Developer",
-        "company": "TeamWork Capacitación Ltda.",
+        "company": "Team-Work Capacitación Ltda.",
         "period": "Jul 2022 – Present",
         "startDate": "2022-07",
         "endDate": null,
         "location": "Santiago, Chile · Full-time",
-        "description": "The team's technical reference, responsible for architecture decisions, standards, and cloud integration. I automated repetitive work such as data, ID card, and business rule validation: manual processes that took days or weeks now take minutes. I helped unify nearly every area of the company on a single, faster platform with traceable information, through a continuous cycle of requirements, improvements, and testing with users and clients. I led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. I also led the Softland → Rex+ ERP migration, now in production and continuously improving, and build serverless and applied AI systems for real business operations.",
+        "description": "The team's technical reference, responsible for architecture decisions, standards, and cloud integration. I helped build an ATS platform that unifies recruitment, selection, hiring, and payroll, working continuously with users and clients on requirements, improvements, and validation. I implemented ID card verification with OCR and AI, cutting review time from days to minutes. I led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. I also led the Softland → Rex+ ERP migration, now in production and continuously improving, and build serverless and applied AI systems for real business operations.",
         "tags": ["TypeScript", "Node.js", "Azure", "Azure Bicep", "Infrastructure as Code", "GitHub Actions", "Azure Functions", "PostgreSQL", "CosmosDB", "Service Bus", "SignalR", "Applied AI"]
       },
       {
@@ -237,7 +237,7 @@
       {
         "category": "Campaign website + forms connected to the ATS",
         "title": "Apply once. Open more opportunities.",
-        "description": "I built a website adaptable to Cyber campaigns and a form system connected to TeamWork's ATS. Recruiters configure each campaign, and candidates can apply again without starting over.",
+        "description": "I built a website adaptable to Cyber campaigns and a form system connected to Team-Work's ATS. Recruiters configure each campaign, and candidates can apply again without starting over.",
         "roleLabel": "My contribution",
         "role": "Development of the site and application system: ATS integration, server-side rate limiting, and document validation using OCR, Azure Document Intelligence, and OpenAI vision models.",
         "tags": ["TypeScript", "Azure Functions", "Rate limiting", "OCR", "Azure Document Intelligence", "OpenAI Vision"],
@@ -452,7 +452,7 @@
       },
       {
         "question": "Do you have experience integrating AI into real systems?",
-        "answer": "Yes. I designed and built a 24/7 mass-recruitment agent on Azure serverless, with a cascaded multi-model pipeline able to process tens of thousands of applications during peak demand periods like Cyber Day."
+        "answer": "Yes. I designed and built a 24/7 mass-recruitment agent on Azure serverless, with a cascaded multi-model pipeline able to process hundreds of applications during peak demand periods like Cyber Day."
       },
       {
         "question": "Are you available for remote or freelance work?",

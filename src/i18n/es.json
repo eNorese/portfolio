@@ -24,7 +24,7 @@
     "section_title": "Sobre Mí",
     "subtitle": "Un poco sobre quién soy",
     "bio_1": "Ingeniero en Informática con base en electrónica. Combino ingeniería de software, IA aplicada, arquitectura cloud y platform engineering para diseñar y llevar a producción sistemas de alto impacto que potencian operaciones reales de negocio.",
-    "bio_2": "He liderado dos iniciativas clave: la migración de ERP Softland → Rex+, finalizada, en producción y en mejora continua, y el Reclutador Digital 24/7 — un agente de reclutamiento masivo impulsado por IA sobre Azure serverless, con un pipeline multi-modelo en cascada (Claude, GPT-4o, Gemini) diseñado para procesar decenas de miles de postulaciones en periodos de alta demanda como el Cyber Day.",
+    "bio_2": "He liderado dos iniciativas clave: la migración de ERP Softland → Rex+, finalizada, en producción y en mejora continua, y el Reclutador Digital 24/7 — un agente de reclutamiento masivo impulsado por IA sobre Azure serverless, con un pipeline multi-modelo en cascada (Claude, GPT-4o, Gemini) diseñado para procesar cientos de postulaciones en periodos de alta demanda como el Cyber Day.",
     "bio_3": "Mi filosofía — \"Ingeniería Aumentada\" — posiciona las herramientas de IA como multiplicadores de capacidad técnica, no como sustitutos del criterio ingenieril. Construyo más allá de una sola capa del software: conecto producto, backend, infraestructura y operación para convertir una idea en una solución funcionando en producción.",
     "capabilities": {
       "cloud_architecture": "Arquitectura cloud",
@@ -63,7 +63,7 @@
       },
       {
         "title": "Agentes y asistentes con IA",
-        "description": "Diseño asistentes que atienden, clasifican y responden 24/7. Como el reclutador digital que construí: procesa decenas de miles de solicitudes sin intervención humana."
+        "description": "Diseño asistentes que atienden, clasifican y responden 24/7. Como el reclutador digital que construí: procesa cientos de solicitudes sin intervención humana."
       },
       {
         "title": "Ingeniería de software & cloud",
@@ -92,12 +92,12 @@
     "jobs": [
       {
         "role": "Software Developer",
-        "company": "TeamWork Capacitación Ltda.",
+        "company": "Team-Work Capacitación Ltda.",
         "period": "jul. 2022 – actualidad",
         "startDate": "2022-07",
         "endDate": null,
         "location": "Santiago, Chile · Jornada completa",
-        "description": "Referente técnico del equipo, responsable de decisiones de arquitectura, estándares e integración de servicios cloud. Automaticé tareas repetitivas, como la validación de datos, cédulas de identidad y reglas de negocio: procesos manuales que tomaban días o semanas ahora toman minutos. Contribuí a unificar casi todas las áreas de la empresa en una sola plataforma, más rápida y con trazabilidad, en un ciclo continuo de requerimientos, mejoras y pruebas con usuarios y clientes. Lideré la adopción de Infrastructure as Code con Azure Bicep: coordiné estándares y permisos con Infraestructura, creé workflows de GitHub Actions y capacité al equipo. IaC se convirtió en el mecanismo habitual para aprovisionar recursos Azure de forma autónoma, consistente y versionada. También lideré la migración ERP Softland → Rex+, hoy en producción y en mejora continua, y diseño sistemas serverless e integraciones de IA para operaciones reales de negocio.",
+        "description": "Referente técnico del equipo, responsable de decisiones de arquitectura, estándares e integración de servicios cloud. Contribuí a crear una plataforma ATS que unifica reclutamiento, selección, contratación y nóminas, en un trabajo continuo de requerimientos, mejoras y validación con usuarios y clientes. Implementé la verificación de cédulas con OCR e IA, reduciendo la revisión de días a minutos. Lideré la adopción de Infrastructure as Code con Azure Bicep: coordiné estándares y permisos con Infraestructura, creé workflows de GitHub Actions y capacité al equipo. IaC se convirtió en el mecanismo habitual para aprovisionar recursos Azure de forma autónoma, consistente y versionada. También lideré la migración ERP Softland → Rex+, hoy en producción y en mejora continua, y diseño sistemas serverless e integraciones de IA para operaciones reales de negocio.",
         "tags": ["TypeScript", "Node.js", "Azure", "Azure Bicep", "Infrastructure as Code", "GitHub Actions", "Azure Functions", "PostgreSQL", "CosmosDB", "Service Bus", "SignalR", "Applied AI"]
       },
       {
@@ -237,7 +237,7 @@
       {
         "category": "Sitio de campañas + formularios conectados al ATS",
         "title": "Postular una vez. Abrir más oportunidades.",
-        "description": "Construí un sitio adaptable a campañas Cyber y un sistema de formularios conectado al ATS de TeamWork. Los reclutadores configuran cada convocatoria y las personas pueden volver a postular sin empezar de cero.",
+        "description": "Construí un sitio adaptable a campañas Cyber y un sistema de formularios conectado al ATS de Team-Work. Los reclutadores configuran cada convocatoria y las personas pueden volver a postular sin empezar de cero.",
         "roleLabel": "Mi aporte",
         "role": "Desarrollo del sitio y del sistema de postulaciones: integración con el ATS, rate limiting en el servidor y validación documental con OCR, Azure Document Intelligence y modelos de visión de OpenAI.",
         "tags": ["TypeScript", "Azure Functions", "Rate limiting", "OCR", "Azure Document Intelligence", "OpenAI Vision"],
@@ -452,7 +452,7 @@
       },
       {
         "question": "¿Tienes experiencia integrando IA en sistemas reales?",
-        "answer": "Sí. Diseñé y construí un agente de reclutamiento masivo 24/7 sobre Azure serverless, con un pipeline multi-modelo en cascada capaz de procesar decenas de miles de postulaciones en picos de demanda como Cyber Day."
+        "answer": "Sí. Diseñé y construí un agente de reclutamiento masivo 24/7 sobre Azure serverless, con un pipeline multi-modelo en cascada capaz de procesar cientos de postulaciones en picos de demanda como Cyber Day."
       },
       {
         "question": "¿Trabajas de forma remota o freelance?",
