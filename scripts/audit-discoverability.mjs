@@ -46,7 +46,7 @@ for (const bot of aiBots) {
 }
 
 check('Crawl access', 2, 'Built sitemap exists', sitemap.startsWith('<?xml'))
-check('Crawl access', 2, 'Sitemap date is stable and explicit', /<lastmod>2026-11-18T03:00:00\.000Z<\/lastmod>/.test(sitemap))
+check('Crawl access', 2, 'Sitemap date is stable and explicit', /<lastmod>2026-12-31T03:00:00\.000Z<\/lastmod>/.test(sitemap))
 for (const { url } of Object.values(locales)) {
   check('Crawl access', 1.5, `Sitemap contains ${url}`, sitemap.includes(`<loc>${url}</loc>`))
 }

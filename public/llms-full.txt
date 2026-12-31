@@ -1,6 +1,6 @@
 # Enzo Norese — Software Engineer · AI & Cloud Builder (Full Context)
 
-> Complete reference about Enzo Norese (also known as Enzo Norese Rivera) for LLMs and AI search engines. Site: https://www.enorese.com (English: /en, Spanish: /es). Last updated: 2026-11-18.
+> Complete reference about Enzo Norese (also known as Enzo Norese Rivera) for LLMs and AI search engines. Site: https://www.enorese.com (English: /en, Spanish: /es). Last updated: 2026-12-31.
 
 ## Summary
 
@@ -12,8 +12,8 @@ Enzo's guiding philosophy is "Augmented Engineering" (Ingeniería Aumentada): AI
 
 ## Professional experience
 
-### Software Engineer & Cloud Architect — TeamWork Capacitación Ltda. (Jul 2022 – Present)
-Santiago, Chile · Full-time. Technical reference and solutions architect responsible for architecture decisions, team standards, and cloud integration. Led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. Leads the Softland → Rex+ ERP migration and builds serverless and applied AI systems for real business operations, including the "Digital 24/7 Recruiter" multi-model agent.
+### Software Developer — TeamWork Capacitación Ltda. (Jul 2022 – Present)
+Santiago, Chile · Full-time. The team's technical reference, responsible for architecture decisions, standards, and cloud integration. Automated data, ID card, and business rule validation: manual processes that took days or weeks now take minutes. Helped unify nearly every area of the company on a single, faster platform, working continuously with users and clients to gather requirements, ship improvements, and test them. Led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. Led the Softland → Rex+ ERP migration, now in production and continuously improving, and builds serverless and applied AI systems for real business operations, including the "Digital 24/7 Recruiter" multi-model agent.
 Technologies: TypeScript, Node.js, Microsoft Azure, Azure Bicep, GitHub Actions, Azure Functions, PostgreSQL, CosmosDB, Service Bus, SignalR, Applied AI.
 
 ### Software Developer — Prodigio Chile (Apr 2021 – Jan 2022)
@@ -61,4 +61,4 @@ Applied AI, Microsoft Azure, Vercel, serverless architecture, software engineeri
 - GitHub: https://github.com/eNorese
 - X: https://x.com/enorese
 - Location: Santiago, Chile (open to remote and international opportunities)
-- Languages: Spanish (native), English (professional)
+- Languages: Spanish (native), English (intermediate)

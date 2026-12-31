@@ -6,7 +6,7 @@
 
 Enzo Norese is a Computer Engineer with an electronics background who combines software engineering, applied AI, cloud architecture, and platform engineering. At TeamWork Capacitación Ltda. (Santiago, Chile) he works as technical reference and solutions architect, designing and shipping high-impact systems for real business operations.
 
-He led the adoption of Infrastructure as Code with Azure Bicep, aligned the approach with the Infrastructure team, integrated deployments into GitHub Actions, and trained the development team. IaC is now the standard way the team provisions Azure resources. He also leads the Softland → Rex+ ERP migration and the "Digital 24/7 Recruiter" — an AI-powered mass-recruitment agent on Azure serverless with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini).
+He led the adoption of Infrastructure as Code with Azure Bicep, aligned the approach with the Infrastructure team, integrated deployments into GitHub Actions, and trained the development team. IaC is now the standard way the team provisions Azure resources. He automated data, ID card, and business rule validation, cutting manual processes from days or weeks to minutes, and helped unify nearly every area of the company on a single platform. He also led the Softland → Rex+ ERP migration, now in production, and the "Digital 24/7 Recruiter" — an AI-powered mass-recruitment agent on Azure serverless with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini).
 
 His engineering philosophy — "Augmented Engineering" — treats AI tools as multipliers of technical capability, not replacements for sound engineering judgment.
 
@@ -14,7 +14,7 @@ His engineering philosophy — "Augmented Engineering" — treats AI tools as mu
 
 Enzo Norese es Ingeniero en Informática con base en electrónica. Combina ingeniería de software, IA aplicada, arquitectura cloud y platform engineering para construir y llevar a producción sistemas de alto impacto.
 
-Lideró la adopción de Infrastructure as Code con Azure Bicep, coordinó el enfoque con Infraestructura, integró los despliegues en GitHub Actions y capacitó al equipo. IaC es ahora el mecanismo estándar para aprovisionar recursos Azure. También lidera la migración ERP Softland → Rex+ y el "Reclutador Digital 24/7", un agente de reclutamiento masivo con IA sobre Azure serverless.
+Lideró la adopción de Infrastructure as Code con Azure Bicep, coordinó el enfoque con Infraestructura, integró los despliegues en GitHub Actions y capacitó al equipo. IaC es ahora el mecanismo estándar para aprovisionar recursos Azure. Automatizó la validación de datos, cédulas de identidad y reglas de negocio, reduciendo procesos manuales de días o semanas a minutos, y contribuyó a unificar casi todas las áreas de la empresa en una sola plataforma. También lideró la migración ERP Softland → Rex+, hoy en producción, y el "Reclutador Digital 24/7", un agente de reclutamiento masivo con IA sobre Azure serverless.
 
 ## Stack / Tech
 
@@ -31,7 +31,7 @@ Lideró la adopción de Infrastructure as Code con Azure Bicep, coordinó el enf
 
 - Role: Software Engineer · AI & Cloud Builder (technical reference / go-to engineer)
 - Location: Santiago, Chile — available for remote work and international opportunities
-- Languages: Spanish (native), English (professional)
+- Languages: Spanish (native), English (intermediate)
 - Experience: 6+ years, 40+ projects, 30+ technologies
 
 ## Links

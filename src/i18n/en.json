@@ -24,7 +24,7 @@
     "section_title": "About Me",
     "subtitle": "A little bit about who I am",
     "bio_1": "Computer Engineer with a background in electronics. I combine software engineering, applied AI, cloud architecture, and platform engineering to design and ship high-impact systems that power real business operations.",
-    "bio_2": "I lead two key initiatives: the Softland → Rex+ ERP migration (completed with zero data loss and zero downtime) and the Digital 24/7 Recruiter — an AI-powered mass recruitment agent on Azure serverless, with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini) designed to process tens of thousands of applications during peak demand periods like Cyber Day.",
+    "bio_2": "I have led two key initiatives: the Softland → Rex+ ERP migration, now complete, in production, and continuously improving, and the Digital 24/7 Recruiter — an AI-powered mass recruitment agent on Azure serverless, with a cascaded multi-model pipeline (Claude, GPT-4o, Gemini) designed to process tens of thousands of applications during peak demand periods like Cyber Day.",
     "bio_3": "My engineering philosophy — \"Augmented Engineering\" — positions AI tools as technical capability multipliers, not replacements for sound engineering judgment. I build beyond a single software layer, connecting product, backend, infrastructure, and operations to turn an idea into a working production system.",
     "capabilities": {
       "cloud_architecture": "Cloud architecture",
@@ -75,7 +75,7 @@
       },
       {
         "title": "Zero-downtime cloud migration",
-        "description": "I move your systems to the cloud without losing data or stopping operations — like the ERP migration I ran with zero data loss and zero downtime."
+        "description": "I move your systems to the cloud with a plan that protects your data and business continuity. I led a corporate ERP migration that is now running in production."
       },
       {
         "title": "Consulting & architecture review",
@@ -91,13 +91,13 @@
     "subtitle": "My professional journey",
     "jobs": [
       {
-        "role": "Software Engineer & Cloud Architect",
+        "role": "Software Developer",
         "company": "TeamWork Capacitación Ltda.",
         "period": "Jul 2022 – Present",
         "startDate": "2022-07",
         "endDate": null,
         "location": "Santiago, Chile · Full-time",
-        "description": "Technical lead and solutions architect responsible for architecture decisions, team standards, and cloud integration. I led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. I also lead the Softland → Rex+ ERP migration and build serverless and applied AI systems for real business operations.",
+        "description": "The team's technical reference, responsible for architecture decisions, standards, and cloud integration. I automated repetitive work such as data, ID card, and business rule validation: manual processes that took days or weeks now take minutes. I helped unify nearly every area of the company on a single, faster platform with traceable information, through a continuous cycle of requirements, improvements, and testing with users and clients. I led the adoption of Infrastructure as Code with Azure Bicep: aligned standards and permissions with the Infrastructure team, built GitHub Actions workflows, and trained the development team. IaC became the standard way to provision Azure resources autonomously, consistently, and under version control. I also led the Softland → Rex+ ERP migration, now in production and continuously improving, and build serverless and applied AI systems for real business operations.",
         "tags": ["TypeScript", "Node.js", "Azure", "Azure Bicep", "Infrastructure as Code", "GitHub Actions", "Azure Functions", "PostgreSQL", "CosmosDB", "Service Bus", "SignalR", "Applied AI"]
       },
       {
@@ -456,7 +456,7 @@
       },
       {
         "question": "Are you available for remote or freelance work?",
-        "answer": "Yes. I'm based in Santiago, Chile, and open to remote work and international projects, in both Spanish and English."
+        "answer": "Yes. I'm based in Santiago, Chile, and open to remote work and international projects. Spanish is my native language, and I have an intermediate level of English."
       },
       {
         "question": "What is Augmented Engineering?",
